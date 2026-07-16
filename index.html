@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>我的待办</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="todo-app">
+      <header>
+        <p class="eyebrow">TODAY'S PLAN</p>
+        <h1>我的待办事项</h1>
+        <p id="summary" class="summary">还没有任务，开始安排今天吧。</p>
+      </header>
+
+      <form id="task-form" class="task-form">
+        <label class="sr-only" for="task-input">新任务</label>
+        <input id="task-input" name="task" type="text" maxlength="120" placeholder="例如：完成项目周报" autocomplete="off" required />
+        <button type="submit">添加</button>
+      </form>
+
+      <ul id="task-list" class="task-list" aria-live="polite"></ul>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
